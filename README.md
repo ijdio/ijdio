@@ -15,4 +15,4 @@ Software engineer in Seattle. I build things you can open and play with.
 
 [ijd.io](https://www.ijd.io) · [LinkedIn](https://www.linkedin.com/in/ian-dempsey-49b43a67/)
 
-<sub>This repository is also the source of [ijd.io](https://www.ijd.io).</sub>
+<sub>This repository also holds the previous version of my site. The current one is [zenith](https://github.com/ijdio/zenith).</sub>
